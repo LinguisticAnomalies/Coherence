@@ -21,7 +21,7 @@ dependencies = [
     "nltk>=3.10.2",
     "numba-cuda>=0.30.4",
     "pandas==2.2.3",
-    "scipy==1.14.0",
+    "scipy>=1.15.0",
     "semvecpy>=0.1.26",
     "sentence-transformers>=5.7.0",
     "simcse",
