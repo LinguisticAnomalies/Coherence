@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="CCC_logo.png" alt="Comprehensive Coherence Calculator logo" width="240">
+</p>
+
 ## Introduction
 This site provides code used to estimate a range of coherence metrics, including sequential (e.g. sentence to subsequent sentence) and global (e.g. sentence to all other sentences) metrics. For further details on the metrics concerned, please see:
 
